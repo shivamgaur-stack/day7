@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h2>Form Example</h2>
+
+    <form id="form">
+
+        <input type="email" id="email" placeholder="Enter email">
+
+        <input type="password" id="pass" placeholder="Password" minlength="8" maxlength="10" title="Password must be at least 8 characters and include uppercase, lowercase, and a number" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}">
+
+
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+</html>
